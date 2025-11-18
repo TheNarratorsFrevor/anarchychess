@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dbpfe17f3fp2n"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.7871827, 0, 0.61671996, 0, 1, 0, -0.61671996, 0, 0.7871827, 1.1003225, -0.1516453, 0.63994217)
